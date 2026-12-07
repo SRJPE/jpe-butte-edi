@@ -291,3 +291,71 @@ projectDescriptionID,trapVisitID,siteName,subSiteName,visitTime,visitType,fishPr
 11,3872,Parrott-Phelan canal trap box,canal trap box,2026-06-11T08:30:43Z,End trapping,Processed fish,Trap stopped functioning,,,,Yes,244.0,,15.8999996185303,0.509999990463257
 11,3873,Parrot-Phelan RST,PP RST,2026-06-11T08:30:15Z,Continue trapping,Processed fish,Trap functioning normally,4832.0,3.34999990463257,3.5,Yes,248.0,,15.8999996185303,0.509999990463257
 11,3874,Parrot-Phelan RST,PP RST,2026-06-12T09:15:48Z,End trapping,Processed fish,Trap functioning normally,4682.0,3.25,,Yes,233.0,,17.1000003814697,0.610000014305115
+11,3875,Parrot-Phelan RST,PP RST,2026-11-02T10:30:46Z,Start trap & begin trapping,N/A; not a sampling visit,Trap functioning normally,,,3.20000004768372,Yes,105.0,,9.80000019073486,0.280000001192093
+11,3876,Parrott-Phelan canal trap box,canal trap box,2026-11-02T10:15:13Z,Start trap & begin trapping,N/A; not a sampling visit,Trap functioning normally,,,,Yes,105.0,,9.80000019073486,0.280000001192093
+11,3877,Parrott-Phelan canal trap box,canal trap box,2026-11-03T09:00:49Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,103.0,,9.60000038146973,0.319999992847443
+11,3878,Parrot-Phelan RST,PP RST,2026-11-03T09:15:43Z,Continue trapping,Processed fish,Trap functioning normally,4184.0,3.29999995231628,3.20000004768372,Yes,103.0,,9.60000038146973,0.319999992847443
+11,3879,Parrot-Phelan RST,PP RST,2026-11-04T09:15:12Z,Continue trapping,Processed fish,Trap functioning normally,4400.0,3.20000004768372,3.20000004768372,Yes,108.0,,9.39999961853027,0.330000013113022
+11,3880,Parrott-Phelan canal trap box,canal trap box,2026-11-04T08:30:40Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,108.0,,9.39999961853027,0.330000013113022
+11,3881,Parrott-Phelan canal trap box,canal trap box,2026-11-05T09:00:36Z,Continue trapping,No fish were caught,Trap functioning normally,,,,Yes,108.0,,9.10000038146973,0.419999986886978
+11,3882,Parrot-Phelan RST,PP RST,2026-11-05T09:00:15Z,Continue trapping,Processed fish,Trap functioning normally,4439.0,3.34999990463257,3.34999990463257,Yes,108.0,,9.10000038146973,0.419999986886978
+11,3883,Parrott-Phelan canal trap box,canal trap box,2026-11-06T09:15:34Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,103.0,,9.0,0.360000014305115
+11,3884,Parrot-Phelan RST,PP RST,2026-11-06T09:30:57Z,Continue trapping,Processed fish,Trap functioning normally,4406.0,3.25,3.25,Yes,103.0,,9.0,0.360000014305115
+11,3885,Parrot-Phelan RST,PP RST,2026-11-07T09:00:05Z,Continue trapping,Processed fish,Trap functioning normally,4282.0,3.29999995231628,3.29999995231628,Yes,103.0,,8.80000019073486,0.300000011920929
+11,3886,Parrott-Phelan canal trap box,canal trap box,2026-11-07T08:30:01Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,103.0,,8.80000019073486,0.300000011920929
+11,3887,Parrott-Phelan canal trap box,canal trap box,2026-11-08T10:15:15Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,103.0,,10.1000003814697,0.330000013113022
+11,3888,Parrot-Phelan RST,PP RST,2026-11-08T10:45:20Z,Continue trapping,Processed fish,Trap functioning normally,4723.0,3.25,3.20000004768372,Yes,103.0,,10.1000003814697,0.330000013113022
+11,3889,Parrott-Phelan canal trap box,canal trap box,2026-11-09T09:00:47Z,Continue trapping,No fish were caught,Trap functioning normally,,,,Yes,103.0,,9.30000019073486,0.280000001192093
+11,3890,Parrot-Phelan RST,PP RST,2026-11-09T09:15:40Z,Continue trapping,Processed fish,Trap functioning normally,4019.0,3.29999995231628,3.29999995231628,Yes,103.0,,9.30000019073486,0.280000001192093
+11,3891,Parrott-Phelan canal trap box,canal trap box,2026-11-10T08:30:47Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,103.0,,10.1000003814697,0.340000003576279
+11,3892,Parrot-Phelan RST,PP RST,2026-11-10T08:30:26Z,Continue trapping,Processed fish,Trap functioning normally,4497.0,3.25,3.25,Yes,103.0,,10.1000003814697,0.340000003576279
+11,3893,Parrott-Phelan canal trap box,canal trap box,2026-11-11T08:45:57Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,136.0,,9.89999961853027,0.920000016689301
+11,3894,Parrot-Phelan RST,PP RST,2026-11-11T09:30:50Z,Continue trapping,Processed fish,Trap functioning normally,4681.0,2.90000009536743,2.90000009536743,Yes,136.0,,9.89999961853027,0.920000016689301
+11,3895,Parrot-Phelan RST,PP RST,2026-11-12T09:00:30Z,Continue trapping,Processed fish,Trap functioning normally,3951.0,3.25,3.29999995231628,Yes,133.0,,9.5,0.800000011920929
+11,3896,Parrott-Phelan canal trap box,canal trap box,2026-11-12T08:45:03Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,133.0,,9.5,0.800000011920929
+11,3897,Parrot-Phelan RST,PP RST,2026-11-13T09:45:38Z,End trapping,Processed fish,Trap functioning normally,4180.0,1.39999997615814,,Yes,122.0,,11.1000003814697,0.699999988079071
+11,3898,Parrott-Phelan canal trap box,canal trap box,2026-11-13T09:30:43Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,122.0,,11.1000003814697,0.699999988079071
+11,3899,Parrott-Phelan canal trap box,canal trap box,2026-11-14T00:45:50Z,Unplanned restart,No fish were caught,Trap stopped functioning,,,,Yes,151.0,,11.8000001907349,1.45000004768372
+11,3900,Parrott-Phelan canal trap box,canal trap box,2026-11-15T08:15:11Z,Unplanned restart,No fish were caught,Trap stopped functioning,,,,Yes,111.0,,10.6999998092651,0.740000009536743
+11,3901,Parrot-Phelan RST,PP RST,2026-11-16T09:30:19Z,Start trap & begin trapping,N/A; not a sampling visit,Trap functioning normally,,,3.79999995231628,Yes,283.0,,10.5,7.0
+11,3902,Parrott-Phelan canal trap box,canal trap box,2026-11-16T09:15:38Z,Continue trapping,No fish were caught,Trap functioning normally,,,,Yes,283.0,,10.5,7.0
+11,3903,Parrott-Phelan canal trap box,canal trap box,2026-11-17T08:45:42Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,174.0,,9.0,1.70000004768372
+11,3904,Parrot-Phelan RST,PP RST,2026-11-17T09:00:50Z,Continue trapping,Processed fish,Trap functioning normally,5224.0,3.45000004768372,3.45000004768372,Yes,174.0,,9.0,1.70000004768372
+11,3905,Parrot-Phelan RST,PP RST,2026-11-18T09:30:47Z,End trapping,Processed fish,Trap functioning normally,3997.0,1.89999997615814,,Yes,211.0,,9.30000019073486,1.89999997615814
+11,3906,Parrott-Phelan canal trap box,canal trap box,2026-11-18T09:00:18Z,End trapping,Processed fish,Trap functioning normally,,,,Yes,211.0,,9.30000019073486,1.89999997615814
+11,3907,Parrott-Phelan canal trap box,canal trap box,2026-11-19T09:30:55Z,Start trap & begin trapping,N/A; not a sampling visit,Trap not in service,,,,Yes,590.0,,8.72000026702881,
+11,3908,Parrott-Phelan canal trap box,canal trap box,2026-11-20T09:00:00Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,341.0,,8.60000038146973,2.40000009536743
+11,3909,Parrott-Phelan canal trap box,canal trap box,2026-11-21T08:30:33Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,251.0,,7.19999980926514,3.32999992370605
+11,3910,Parrot-Phelan RST,PP RST,2026-11-20T21:00:27Z,Start trap & begin trapping,No fish were caught,Trap functioning normally,,,3.59999990463257,Yes,341.0,,8.60000038146973,2.40000009536743
+11,3911,Parrot-Phelan RST,PP RST,2026-11-21T09:00:41Z,Continue trapping,Processed fish,Trap functioning normally,5421.0,3.70000004768372,3.75,Yes,248.0,,7.19999980926514,3.32999992370605
+11,3912,Parrot-Phelan RST,PP RST,2026-11-22T08:45:01Z,Continue trapping,Processed fish,Trap functioning normally,5140.0,3.75,3.84999990463257,Yes,183.0,,8.0,0.980000019073486
+11,3913,Parrott-Phelan canal trap box,canal trap box,2026-11-22T08:45:23Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,183.0,,8.0,0.980000019073486
+11,3914,Parrott-Phelan canal trap box,canal trap box,2026-11-23T09:00:51Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,174.0,,7.90000009536743,0.610000014305115
+11,3915,Parrot-Phelan RST,PP RST,2026-11-23T09:15:10Z,Continue trapping,Processed fish,Trap functioning normally,5217.0,3.70000004768372,3.65000009536743,Yes,174.0,,7.90000009536743,0.610000014305115
+11,3916,Parrot-Phelan RST,PP RST,2026-11-24T09:15:58Z,Continue trapping,Processed fish,Trap functioning normally,5002.0,3.65000009536743,3.5,Yes,161.0,,7.40000009536743,0.560000002384186
+11,3917,Parrott-Phelan canal trap box,canal trap box,2026-11-24T08:45:23Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,164.0,,7.40000009536743,0.560000002384186
+11,3918,Parrott-Phelan canal trap box,canal trap box,2026-11-25T08:30:10Z,End trapping,No fish were caught,Trap functioning normally,,,,Yes,164.0,,8.69999980926514,0.5
+11,3919,Parrot-Phelan RST,PP RST,2026-11-25T08:45:49Z,End trapping,Processed fish,Trap functioning normally,5048.0,3.65000009536743,,Yes,164.0,,8.69999980926514,0.5
+11,3920,Parrott-Phelan canal trap box,canal trap box,2026-11-28T08:45:24Z,Continue trapping,No fish were caught,Trap stopped functioning,,,,Yes,161.0,,9.19999980926514,0.409999996423721
+11,3921,Parrott-Phelan canal trap box,canal trap box,2026-11-27T10:30:08Z,Start trap & begin trapping,N/A; not a sampling visit,Trap not in service,,,,Yes,161.0,,8.39999961853027,0.449999988079071
+11,3922,Parrot-Phelan RST,PP RST,2026-11-27T10:30:09Z,Start trap & begin trapping,N/A; not a sampling visit,Trap not in service,,,3.20000004768372,Yes,161.0,,8.39999961853027,0.449999988079071
+11,3923,Parrot-Phelan RST,PP RST,2026-11-28T09:00:11Z,Continue trapping,Processed fish,Trap functioning normally,4687.0,3.5,3.54999995231628,Yes,161.0,,9.19999980926514,0.409999996423721
+11,3924,Parrot-Phelan RST,PP RST,2026-11-29T08:45:18Z,Continue trapping,Processed fish,Trap functioning normally,4781.0,2.5,3.5,Yes,164.0,,9.5,0.560000002384186
+11,3925,Parrott-Phelan canal trap box,canal trap box,2026-11-29T08:30:08Z,Continue trapping,No fish were caught,Trap functioning normally,,,,Yes,164.0,,9.5,0.560000002384186
+11,3926,Parrot-Phelan RST,PP RST,2026-11-30T08:45:13Z,Continue trapping,Processed fish,Trap functioning normally,2645.0,2.45000004768372,3.65000009536743,Yes,516.0,,10.0,5.5
+11,3927,Parrott-Phelan canal trap box,canal trap box,2026-11-30T08:30:49Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,527.0,,10.0,5.5
+11,3928,Parrott-Phelan canal trap box,canal trap box,2026-12-01T08:45:52Z,Continue trapping,No fish were caught,Trap functioning normally,,,,Yes,279.0,,9.39999961853027,1.5
+11,3929,Parrot-Phelan RST,PP RST,2026-12-01T09:15:29Z,Continue trapping,Processed fish,Trap functioning normally,4585.0,2.75,3.65000009536743,Yes,279.0,,9.39999961853027,1.5
+11,3930,Parrott-Phelan canal trap box,canal trap box,2026-12-02T08:45:07Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,222.0,,8.39999961853027,0.740000009536743
+11,3931,Parrot-Phelan RST,PP RST,2026-12-02T09:30:33Z,Continue trapping,Processed fish,Trap functioning normally,4533.0,3.09999990463257,3.70000004768372,Yes,222.0,,8.39999961853027,0.790000021457672
+11,3932,Parrott-Phelan canal trap box,canal trap box,2026-12-03T08:30:41Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,225.0,,8.5,0.759999990463257
+11,3933,Parrot-Phelan RST,PP RST,2026-12-03T08:45:00Z,Continue trapping,Processed fish,Trap functioning normally,4972.0,3.54999995231628,3.79999995231628,Yes,225.0,,8.5,0.759999990463257
+11,3934,Parrot-Phelan RST,PP RST,2026-12-04T09:00:35Z,Continue trapping,Processed fish,Trap functioning normally,4947.0,3.40000009536743,4.19999980926514,Yes,354.0,,8.5,1.60000002384186
+11,3935,Parrott-Phelan canal trap box,canal trap box,2026-12-04T08:45:16Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,354.0,,8.5,1.60000002384186
+11,3936,Parrot-Phelan RST,PP RST,2026-12-05T08:45:51Z,Continue trapping,Processed fish,Trap functioning normally,5585.0,3.75,3.75,Yes,367.0,,6.90000009536743,2.20000004768372
+11,3937,Parrott-Phelan canal trap box,canal trap box,2026-12-05T08:45:47Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,267.0,,6.90000009536743,2.20000004768372
+11,3938,Parrott-Phelan canal trap box,canal trap box,2026-10-06T08:30:53Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,215.0,,6.69999980926514,0.649999976158142
+11,3939,Parrott-Phelan canal trap box,canal trap box,2026-12-06T08:30:10Z,Continue trapping,Processed fish,Trap functioning normally,,,,Yes,215.0,,6.69999980926514,0.649999976158142
+11,3940,Parrot-Phelan RST,PP RST,2026-12-06T09:00:26Z,Continue trapping,Processed fish,Trap functioning normally,5298.0,3.59999990463257,3.90000009536743,Yes,215.0,,6.69999980926514,0.649999976158142
+11,3941,Parrott-Phelan canal trap box,canal trap box,2026-12-07T08:45:17Z,Unplanned restart,No fish were caught,Trap stopped functioning,,,,Yes,204.0,,5.90000009536743,0.529999971389771
+11,3943,Parrot-Phelan RST,PP RST,2026-12-07T09:15:33Z,Continue trapping,Processed fish,Trap functioning normally,5254.0,3.65000009536743,3.59999990463257,Yes,204.0,,5.90000009536743,0.529999971389771
