@@ -9475,10 +9475,10 @@ ProjectDescriptionID,catchRawID,trapVisitID,commonName,releaseID,atCaptureRun,fi
 11,76254,3929,Sacramento sucker,255,Not recorded,Natural,Not recorded,,212.0,1,2026-12-01T09:15:29Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76255,3929,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,108.0,1,2026-12-01T09:15:29Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76256,3929,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,,1,2026-12-01T09:15:29Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76257,3930,Chinook salmon,255,Spring,Natural,Not recorded,33.0,,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76257,3930,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),33.0,,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76258,3930,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
-11,76259,3930,Chinook salmon,255,Spring,Natural,Not recorded,32.0,,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
-11,76260,3930,Chinook salmon,255,Spring,Natural,Not recorded,34.0,,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76259,3930,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),32.0,,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76260,3930,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76261,3930,Riffle sculpin,255,Not recorded,Natural,Not recorded,,60.0,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76262,3930,Riffle sculpin,255,Not recorded,Natural,Not recorded,,43.0,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76263,3930,Riffle sculpin,255,Not recorded,Natural,Not recorded,,40.0,1,2026-12-02T08:45:07Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
@@ -9529,22 +9529,22 @@ ProjectDescriptionID,catchRawID,trapVisitID,commonName,releaseID,atCaptureRun,fi
 11,76308,3933,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,124.0,1,2026-12-03T08:45:00Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76309,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76310,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76311,3934,Chinook salmon,255,Spring,Natural,Button-up fry,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76311,3934,Chinook salmon,255,Spring,Natural,Not recorded,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76312,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),33.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76313,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),31.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76314,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),32.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76315,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),33.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76316,3934,Chinook salmon,255,Spring,Natural,Button-up fry,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76317,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76318,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),36.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76319,3934,Chinook salmon,255,Spring,Natural,Button-up fry,35.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76320,3934,Chinook salmon,255,Spring,Natural,Button-up fry,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76321,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),36.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76322,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76323,3934,Chinook salmon,255,Spring,Natural,Button-up fry,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76324,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76325,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),36.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76326,3934,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),38.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76316,3934,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76317,3934,Chinook salmon,255,Spring,Natural,Not recorded,34.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76318,3934,Chinook salmon,255,Spring,Natural,Not recorded,36.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76319,3934,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76320,3934,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76321,3934,Chinook salmon,255,Spring,Natural,Not recorded,36.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76322,3934,Chinook salmon,255,Spring,Natural,Not recorded,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76323,3934,Chinook salmon,255,Spring,Natural,Not recorded,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76324,3934,Chinook salmon,255,Spring,Natural,Not recorded,37.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76325,3934,Chinook salmon,255,Spring,Natural,Not recorded,36.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76326,3934,Chinook salmon,255,Spring,Natural,Not recorded,38.0,,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76327,3934,California roach,255,Not recorded,Natural,Not recorded,,61.0,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76328,3934,Hardhead,255,Not recorded,Natural,Not recorded,,158.0,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76329,3934,Riffle sculpin,255,Not recorded,Natural,Not recorded,,75.0,1,2026-12-04T09:00:35Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
@@ -9607,12 +9607,12 @@ ProjectDescriptionID,catchRawID,trapVisitID,commonName,releaseID,atCaptureRun,fi
 11,76388,3937,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-05T08:45:47Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76389,3938,Chinook salmon,255,Spring,Natural,Button-up fry,36.0,,1,2026-10-06T08:30:53Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76390,3938,Chinook salmon,255,Fall,Natural,Yolk sac fry (alevin),32.0,,1,2026-10-06T08:30:53Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
-11,76391,3939,Chinook salmon,255,Spring,Natural,Button-up fry,36.0,,1,2026-12-06T08:30:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76391,3939,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-06T08:30:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76392,3939,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),32.0,,1,2026-12-06T08:30:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
 11,76393,3940,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),30.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76394,3940,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),36.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76395,3940,Chinook salmon,255,Spring,Natural,Button-up fry,35.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
-11,76396,3940,Chinook salmon,255,Spring,Natural,Button-up fry,36.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76395,3940,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76396,3940,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76397,3940,Chinook salmon,255,Spring,Natural,Yearling,101.0,,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76398,3940,Sacramento sucker,255,Not recorded,Natural,Not recorded,,250.0,1,2026-12-06T09:00:26Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76399,3941,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-07T08:45:17Z,Unplanned restart,Parrott-Phelan canal trap box,canal trap box,,Yes
@@ -9638,3 +9638,345 @@ ProjectDescriptionID,catchRawID,trapVisitID,commonName,releaseID,atCaptureRun,fi
 11,76440,3943,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-07T09:15:33Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76441,3943,Sacramento pikeminnow,255,Not recorded,Natural,Juvenile,,216.0,1,2026-12-07T09:15:33Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
 11,76442,3943,Sacramento sucker,255,Not recorded,Natural,Not recorded,,250.0,1,2026-12-07T09:15:33Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76443,3944,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76444,3944,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76445,3944,California roach,255,Not recorded,Natural,Not recorded,,71.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76446,3944,River lamprey,255,Not recorded,Natural,Not recorded,,128.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76447,3944,River lamprey,255,Not recorded,Natural,Not recorded,,115.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76448,3944,Riffle sculpin,255,Not recorded,Natural,Not recorded,,46.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76449,3944,Riffle sculpin,255,Not recorded,Natural,Not recorded,,40.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76450,3944,Riffle sculpin,255,Not recorded,Natural,Not recorded,,46.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76451,3944,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,147.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76452,3944,Western brook lamprey,255,Not recorded,Natural,Not recorded,,156.0,1,2026-12-08T10:00:52Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76453,3945,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76454,3945,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76455,3945,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76456,3945,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76457,3945,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76458,3945,Chinook salmon,255,Spring,Natural,Parr,33.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76459,3945,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76460,3945,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76461,3945,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76462,3945,Steelhead / rainbow trout,255,Not recorded,Natural,Adult,195.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76463,3945,Steelhead / rainbow trout,255,Not recorded,Natural,Adult,250.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76464,3945,Steelhead / rainbow trout,255,Not recorded,Natural,Adult,220.0,,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76465,3945,Hardhead,255,Not recorded,Natural,Not recorded,,184.0,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76466,3945,Hardhead,255,Not recorded,Natural,Not recorded,,250.0,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76467,3945,Hardhead,255,Not recorded,Natural,Not recorded,,250.0,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76468,3945,Riffle sculpin,255,Not recorded,Natural,Not recorded,,57.0,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76469,3945,Riffle sculpin,255,Not recorded,Natural,Not recorded,,74.0,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76470,3945,Sacramento pikeminnow,255,Not recorded,Natural,Not recorded,,255.0,1,2026-12-08T10:15:51Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76471,3946,Chinook salmon,255,Spring,Natural,Parr,33.0,,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76472,3946,Chinook salmon,255,Spring,Natural,Yearling,94.0,,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76473,3946,Steelhead / rainbow trout,255,Not recorded,Natural,Adult,163.0,,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76474,3946,Hardhead,255,Not recorded,Natural,Not recorded,,160.0,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76475,3946,Hardhead,255,Not recorded,Natural,Not recorded,,60.0,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76476,3946,Hardhead,255,Not recorded,Natural,Not recorded,,175.0,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76477,3946,Hardhead,255,Not recorded,Natural,Not recorded,,209.0,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76478,3946,Riffle sculpin,255,Not recorded,Natural,Not recorded,,91.0,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76479,3946,Sacramento sucker,255,Not recorded,Natural,Not recorded,,107.0,1,2026-12-09T08:45:08Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76480,3947,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-09T08:45:46Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76481,3947,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-09T08:45:46Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76482,3947,Riffle sculpin,255,Not recorded,Natural,Not recorded,,88.0,1,2026-12-09T08:45:46Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76483,3947,Riffle sculpin,255,Not recorded,Natural,Not recorded,,51.0,1,2026-12-09T08:45:46Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76484,3947,Riffle sculpin,255,Not recorded,Natural,Not recorded,,53.0,1,2026-12-09T08:45:46Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76485,3948,Chinook salmon,255,Spring,Natural,Fry,29.0,,1,2026-12-10T08:30:25Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76486,3948,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-10T08:30:25Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76487,3948,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-10T08:30:25Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76488,3948,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-10T08:30:25Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76489,3948,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-10T08:30:25Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76490,3948,California roach,255,Spring,Natural,Not recorded,,53.0,1,2026-12-10T08:30:25Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76491,3949,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-10T08:30:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,Spring,Yes
+11,76492,3949,Riffle sculpin,255,Not recorded,Natural,Not recorded,,47.0,1,2026-12-10T08:30:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76493,3949,Riffle sculpin,255,Not recorded,Natural,Not recorded,,55.0,1,2026-12-10T08:30:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76494,3949,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,172.0,1,2026-12-10T08:30:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76495,3949,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,153.0,1,2026-12-10T08:30:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76496,3949,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,,1,2026-12-10T08:30:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76497,3950,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-11T09:15:42Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76498,3950,Hardhead,255,Not recorded,Natural,Not recorded,,139.0,1,2026-12-11T09:15:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76499,3950,Riffle sculpin,255,Not recorded,Natural,Not recorded,,48.0,1,2026-12-11T09:15:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76500,3950,Sacramento sucker,255,Not recorded,Natural,Not recorded,,113.0,1,2026-12-11T09:15:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76501,3951,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-11T08:45:26Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,Spring,Yes
+11,76502,3951,Riffle sculpin,255,Not recorded,Natural,Not recorded,,54.0,1,2026-12-11T08:45:26Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76503,3951,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,131.0,1,2026-12-11T08:45:26Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76504,3951,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,126.0,1,2026-12-11T08:45:26Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76505,3952,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-12T08:15:57Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76506,3952,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-12T08:15:57Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76507,3952,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,135.0,1,2026-12-12T08:15:57Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76508,3953,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-12T08:45:21Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76509,3953,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-12T08:45:21Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76510,3954,Steelhead / rainbow trout,255,Not recorded,Natural,Yearling,234.0,,1,2026-12-13T12:15:24Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76511,3954,California roach,255,Not recorded,Natural,Not recorded,,88.0,1,2026-12-13T12:15:24Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76512,3954,California roach,255,Not recorded,Natural,Not recorded,,145.0,1,2026-12-13T12:15:24Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76513,3954,Riffle sculpin,255,Not recorded,Natural,Not recorded,,77.0,1,2026-12-13T12:15:24Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76514,3955,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-13T12:15:30Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76515,3955,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-13T12:15:30Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76516,3956,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76517,3956,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,220.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76518,3956,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,225.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76519,3956,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76520,3956,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76521,3956,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76522,3956,Chinook salmon,255,Spring,Natural,Yearling,104.0,,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76523,3956,California roach,255,Spring,Natural,Not recorded,,86.0,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76524,3956,California roach,255,Spring,Natural,Not recorded,,60.0,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76525,3956,Riffle sculpin,255,Not recorded,Natural,Not recorded,,80.0,1,2026-12-14T09:00:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76526,3957,River lamprey,255,Not recorded,Natural,Not recorded,,155.0,1,2026-12-14T08:30:17Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76527,3957,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-14T08:30:17Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76528,3958,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76529,3958,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76530,3958,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),33.0,,1,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76531,3958,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76532,3958,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76533,3958,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,Spring,Yes
+11,76534,3958,Riffle sculpin,255,Not recorded,Natural,Not recorded,,34.0,1,2026-12-15T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,Not recorded,Yes
+11,76535,3959,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-15T09:00:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76536,3959,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-15T09:00:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76537,3959,Western brook lamprey,255,Not recorded,Natural,Not recorded,,156.0,1,2026-12-15T09:00:11Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76538,3960,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-16T09:00:26Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76539,3960,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-16T09:00:26Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76540,3961,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76541,3961,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76542,3961,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76543,3961,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76544,3961,Chinook salmon,255,Spring,Natural,Fry,38.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76545,3961,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76546,3961,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),35.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76547,3961,Chinook salmon,255,Spring,Natural,Yolk sac fry (alevin),34.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76548,3961,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76549,3961,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76550,3961,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76551,3961,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76552,3961,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76553,3961,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76554,3961,Riffle sculpin,255,Not recorded,Natural,Not recorded,,45.0,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76555,3961,Sacramento pikeminnow,255,Not recorded,Natural,Not recorded,,86.0,1,2026-12-16T09:15:22Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76556,3962,Chinook salmon,255,Spring,Natural,Fry,30.0,,1,2026-12-17T09:00:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76557,3962,Chinook salmon,255,Spring,Natural,Fry,32.0,,1,2026-12-17T09:00:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76558,3962,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-17T09:00:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76559,3962,Riffle sculpin,255,Not recorded,Natural,Not recorded,,54.0,1,2026-12-17T09:00:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76560,3962,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,126.0,1,2026-12-17T09:00:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76561,3962,Unknown lamprey (Entosphenus or Lampetra),255,Not recorded,Natural,Not recorded,,155.0,1,2026-12-17T09:00:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76562,3963,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76563,3963,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76564,3963,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76565,3963,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76566,3963,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76567,3963,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76568,3963,Riffle sculpin,255,Not recorded,Natural,Not recorded,,49.0,1,2026-12-17T09:15:44Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76569,3964,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-18T09:45:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76570,3964,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-18T09:45:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76571,3964,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-18T09:45:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76572,3964,Chinook salmon,255,Spring,Natural,Not recorded,34.0,,1,2026-12-18T09:45:09Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76573,3965,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76574,3965,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76575,3965,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76576,3965,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76577,3965,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76578,3965,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76579,3965,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76580,3965,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76581,3965,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76582,3965,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76583,3965,Hardhead,255,Not recorded,Natural,Not recorded,,114.0,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76584,3965,Hardhead,255,Not recorded,Natural,Not recorded,,44.0,1,2026-12-18T10:00:04Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76585,3966,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-19T12:45:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76586,3966,California roach,255,Not recorded,Natural,Not recorded,,115.0,1,2026-12-19T12:45:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76587,3966,California roach,255,Not recorded,Natural,Not recorded,,127.0,1,2026-12-19T12:45:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76588,3966,Riffle sculpin,255,Not recorded,Natural,Not recorded,,79.0,1,2026-12-19T12:45:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76589,3966,Sacramento pikeminnow,255,Not recorded,Natural,Not recorded,,250.0,1,2026-12-19T12:45:42Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76590,3967,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-19T12:15:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76591,3967,Riffle sculpin,255,Not recorded,Natural,Not recorded,,55.0,0,2026-12-19T12:15:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76592,3968,Chinook salmon,255,Spring,Natural,Fry,,,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76593,3968,Chinook salmon,255,Spring,Natural,Fry,,,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76594,3968,Chinook salmon,255,Spring,Natural,Fry,,,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76595,3968,Riffle sculpin,255,Not recorded,Natural,Not recorded,,86.0,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76596,3968,Riffle sculpin,255,Not recorded,Natural,Not recorded,,56.0,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76597,3968,Riffle sculpin,255,Not recorded,Natural,Not recorded,,78.0,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76598,3968,Riffle sculpin,255,Not recorded,Natural,Not recorded,,79.0,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76599,3968,Riffle sculpin,255,Not recorded,Natural,Not recorded,,77.0,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76600,3968,Steelhead / rainbow trout,255,Not recorded,Natural,Juvenile,,,1,2026-12-20T09:15:12Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76601,3969,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-20T09:00:20Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76602,3969,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-20T09:00:20Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76603,3970,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-21T09:15:57Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76604,3970,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-21T09:15:57Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76605,3971,Chinook salmon,255,Not recorded,Natural,Not recorded,,,0,2026-12-21T09:00:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76606,3971,Steelhead / rainbow trout,255,Not recorded,Natural,Not recorded,,,0,2026-12-21T09:00:10Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76607,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76608,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76609,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76610,3972,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76611,3972,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76612,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76613,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76614,3972,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76615,3972,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76616,3972,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76617,3972,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76618,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76619,3972,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76620,3972,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76621,3972,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76622,3972,Chinook salmon,255,Spring,Natural,Fry,38.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76623,3972,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76624,3972,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76625,3972,Chinook salmon,255,Spring,Natural,Parr,38.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76626,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76627,3972,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76628,3972,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76629,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76630,3972,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76631,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76632,3972,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76633,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76634,3972,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76635,3972,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76636,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76637,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76638,3972,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76639,3972,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76640,3972,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76641,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76642,3972,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76643,3972,Chinook salmon,255,Spring,Natural,Parr,39.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76644,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76645,3972,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76646,3972,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76647,3972,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76648,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76649,3972,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76650,3972,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76651,3972,Chinook salmon,255,Spring,Natural,Not recorded,35.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76652,3972,Chinook salmon,255,Spring,Natural,Not recorded,37.0,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76653,3972,Riffle sculpin,255,Not recorded,Natural,Not recorded,,51.0,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76654,3972,Riffle sculpin,255,Not recorded,Natural,Not recorded,,46.0,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76655,3972,Riffle sculpin,255,Spring,Natural,Not recorded,,,1,2026-12-22T08:45:37Z,Continue trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76656,3973,Chinook salmon,255,Spring,Natural,Silvery parr,101.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76657,3973,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76658,3973,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76659,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76660,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76661,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76662,3973,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76663,3973,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76664,3973,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76665,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76666,3973,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76667,3973,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76668,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76669,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76670,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76671,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76672,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76673,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76674,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76675,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76676,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76677,3973,Chinook salmon,255,Spring,Natural,Parr,38.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76678,3973,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76679,3973,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76680,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76681,3973,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76682,3973,Chinook salmon,255,Spring,Natural,Parr,38.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76683,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76684,3973,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76685,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76686,3973,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76687,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76688,3973,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76689,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76690,3973,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76691,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76692,3973,Chinook salmon,255,Spring,Natural,Parr,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76693,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76694,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76695,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76696,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76697,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76698,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76699,3973,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76700,3973,Chinook salmon,255,Spring,Natural,Parr,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76701,3973,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76702,3973,Chinook salmon,255,Spring,Natural,Parr,39.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76703,3973,Chinook salmon,255,Spring,Natural,Parr,34.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76704,3973,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76705,3973,Chinook salmon,255,Spring,Natural,Parr,35.0,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76706,3973,Chinook salmon,255,Spring,Natural,Not recorded,,,184,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76707,3973,Riffle sculpin,255,Not recorded,Natural,Not recorded,,36.0,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76708,3973,Riffle sculpin,255,Not recorded,Natural,Not recorded,,46.0,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76709,3973,Riffle sculpin,255,Not recorded,Natural,Not recorded,,,1,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76710,3974,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76711,3974,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76712,3974,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76713,3974,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76714,3974,Chinook salmon,255,Spring,Natural,Fry,38.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76715,3974,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76716,3974,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76717,3974,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76718,3974,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76719,3974,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76720,3974,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76721,3974,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76722,3974,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76723,3974,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76724,3974,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76725,3974,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76726,3974,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76727,3974,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76728,3974,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76729,3974,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76730,3974,Chinook salmon,255,Spring,Natural,Not recorded,36.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76731,3974,Chinook salmon,255,Spring,Natural,Not recorded,38.0,,1,2026-12-23T08:30:42Z,End trapping,Parrott-Phelan canal trap box,canal trap box,,Yes
+11,76732,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76733,3975,Chinook salmon,255,Spring,Natural,Fry,39.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76734,3975,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76735,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76736,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76737,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76738,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76739,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76740,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76741,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76742,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76743,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76744,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76745,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76746,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76747,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76748,3975,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76749,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76750,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76751,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76752,3975,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76753,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76754,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76755,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76756,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76757,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76758,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76759,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76760,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76761,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76762,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76763,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76764,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76765,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76766,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76767,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76768,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76769,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76770,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76771,3975,Chinook salmon,255,Spring,Natural,Fry,33.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76772,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76773,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76774,3975,Chinook salmon,255,Spring,Natural,Fry,37.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76775,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76776,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76777,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76778,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76779,3975,Chinook salmon,255,Spring,Natural,Fry,35.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76780,3975,Chinook salmon,255,Spring,Natural,Fry,36.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76781,3975,Chinook salmon,255,Spring,Natural,Fry,34.0,,1,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76782,3975,Chinook salmon,255,Spring,Natural,Not recorded,,,38,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76783,3975,Chinook salmon,255,Spring,Natural,Not recorded,,,2,2026-12-23T08:45:21Z,End trapping,Parrot-Phelan RST,PP RST,,Yes
+11,76784,3973,Chinook salmon,255,Not recorded,Natural,Not recorded,,,2,2026-12-22T09:30:30Z,Continue trapping,Parrot-Phelan RST,PP RST,,Yes
